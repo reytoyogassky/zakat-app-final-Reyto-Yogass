@@ -1,0 +1,9 @@
+{
+  "/(app)/page": "app/(app)/page.js",
+  "/(app)/mustahik/page": "app/(app)/mustahik/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(app)/pengaturan/page": "app/(app)/pengaturan/page.js",
+  "/(app)/laporan/keseluruhan/page": "app/(app)/laporan/keseluruhan/page.js",
+  "/(app)/muzaki/page": "app/(app)/muzaki/page.js",
+  "/(app)/laporan/harian/page": "app/(app)/laporan/harian/page.js"
+}
