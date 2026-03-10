@@ -1135,30 +1135,6 @@ video {
   background-color: rgb(19 43 30 / var(--tw-bg-opacity, 1));
 }
 /* Stat cards */
-.stat{
-  border-radius: 16px;
-  border-width: 1px;
-  --tw-border-opacity: 1;
-  border-color: rgb(231 229 228 / var(--tw-border-opacity, 1));
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
-}
-.stat:is(.dark *){
-  --tw-border-opacity: 1;
-  border-color: rgb(30 61 42 / var(--tw-border-opacity, 1));
-  --tw-bg-opacity: 1;
-  background-color: rgb(19 43 30 / var(--tw-bg-opacity, 1));
-}
-.stat {
-    box-shadow: var(--tw-shadow, 0 1px 4px rgba(0,0,0,0.07));
-    display: flex;
-    align-items: flex-start;
-    gap: 0.75rem;
-    padding: 1rem;
-  }
-@media print {
-  .stat { border: 1px solid #e5e7eb; box-shadow: none; }
-}
 /* Section divider */
 .divider{
   margin-top: 0.25rem;
@@ -1332,9 +1308,6 @@ video {
 }
 .mt-8{
   margin-top: 2rem;
-}
-.block{
-  display: block;
 }
 .inline{
   display: inline;
